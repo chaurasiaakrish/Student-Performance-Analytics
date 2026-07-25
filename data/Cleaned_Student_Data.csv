@@ -1,0 +1,1001 @@
+Roll,Name,Age,Gender,Marks,Branch,Email,City,Join_Date,Fees_Paid
+1001,Shalini,21.0,PREFER NOT TO DISCLOSE,69.7816411682893,CSE,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1002,Unknown,21.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1003,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-10,45000.0
+1004,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1005,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1006,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1007,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1008,Meena,20.0,Female,69.7816411682893,ECE,invalid,Pune,2023-03-08,45000.0
+1009,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1010,Anuj,20.0,Male,69.7816411682893,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1011,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1012,Kiran,19.0,Male,69.7816411682893,E.C.E,kiran@gmail.com,Pune,2023-03-18,45000.0
+1013,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1014,Amit,21.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1015,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1016,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1017,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1018, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1019,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-01-10,45000.0
+1020,Farah,22.0,Female,81.0,MECHANICAL,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1021,Sanjay,150.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,forty thousand
+1022,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1023, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1024,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1025,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1026,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1027,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1028,Farah,150.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1029,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1030,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1031,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1032,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1033,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1034,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1035,Unknown,21.0,Male,67.0,MECHANICAL,invalid,Delhi,2023-01-25,45000.0
+1036,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1037,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1038,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1039,Unknown,20.0,Female,91.0,ECE,invalid,Mumbai,2023-04-20,45000.0
+1040,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1041,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1042,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1042,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,-45000
+1044,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1045,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1046,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1047,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1047,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1049,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1050,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1051, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,-45000
+1052,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1053,Ajay,21.0,PREFER NOT TO DISCLOSE,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1054,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1055,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1056,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1056,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1058,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1059,Komal,19.0,Female,55.0,E.C.E,komal@gmail.com,Pune,2023-04-15,45000.0
+1060,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1061,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1062,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1063,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1064,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1065,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1066, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1067,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1068,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1069,Priya,19.0,PREFER NOT TO DISCLOSE,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1069,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1070,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1072,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1073,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1074,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1075,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1076,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-01-10,45000.0
+1077,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1078,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1079,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1080,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1081,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1082,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1083,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1084,Amit,21.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1085,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-01-10,45000.0
+1086,Akash,23.0,Male,69.7816411682893,ME,invalid,Pune,2023-02-22,45000.0
+1087,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1088,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1089,Harsh,21.0,PREFER NOT TO DISCLOSE,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1090,Unknown,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1090,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1092,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1093,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1094,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1095,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1096,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1097,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1098,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1099,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1100,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1101,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1102,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-01-10,45000.0
+1103,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1104,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1105,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1106,Unknown,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1107,Anuj,20.0,Male,69.7816411682893,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1108,   Ravi   ,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1109,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1110,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1111,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1111,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1113,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1114,Sneha,20.0,Female,78.0,ECE,invalid,Pune,2023-05-01,45000.0
+1115,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1116,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1117,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1118,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1119,Simran,19.0,Female,69.7816411682893,E.C.E,invalid,Chennai,2023-03-01,45000.0
+1120,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1121,Pooja,21.0,Female,69.7816411682893,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1122,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1123,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1124,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1125,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1126,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1127,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1128,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1129,Farah,22.0,Female,81.0,CSE,invalid,Mumbai,2023-05-08,45000.0
+1130,Amit,21.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1131,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1132,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1133,Komal,19.0,Female,69.7816411682893,ME,komal@gmail.com,Pune,2023-04-15,-45000
+1134,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1135,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1136,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1137,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1138,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1139,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1140,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1141,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,-45000
+1142,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1143,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-01-10,45000.0
+1144,Unknown,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1145,Swati,21.0,Female,59.0,CSE,invalid,Pune,2023-03-25,45000.0
+1146,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1147,Unknown,21.0,PREFER NOT TO DISCLOSE,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1148,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1149,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1150,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1151,Ramesh,22.0,Male,34.0,ECE,invalid,Mumbai,2023-02-12,45000.0
+1152,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1153,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1154,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,forty thousand
+1155,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1156,Unknown,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1157,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1158,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1159,   Ravi   ,20.0,PREFER NOT TO DISCLOSE,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1160,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1161,Naveen,20.0,PREFER NOT TO DISCLOSE,54.0,CSE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1162,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1163,Yogesh,21.0,Male,69.7816411682893,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1164,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1165,Abhishek,21.0,Male,69.7816411682893,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1166,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1167,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1168,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1169,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1170,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1171, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1172,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1173,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1174,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1175,Ajay,21.0,Male,69.7816411682893,ECE,invalid,Delhi,2023-03-28,45000.0
+1176,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1177,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1178,Farah,22.0,Female,81.0,CSE,invalid,Mumbai,2023-05-08,45000.0
+1179,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1180,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1181,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1182,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1183,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1184,Shalini,21.0,Female,69.7816411682893,ME,invalid,Delhi,2023-04-25,45000.0
+1185,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1186,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1187,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1188,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1189,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1190,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1191,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1192,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1193,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,invalid,Mumbai,2023-02-15,45000.0
+1194,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1195,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1196,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1197,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1198,Sneha,20.0,Female,78.0,CSE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1199,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1200,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1201,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1202,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1203,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1204,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1205,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1206,Sameer,23.0,Male,91.0,CSE,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1207,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1207,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1209,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1210, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1211,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1212,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1213,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1213,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1215,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1216,Sameer,23.0,Male,91.0,E.C.E,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1217, Ravi ,21.0,Male,78.0,E.C.E,ravi@gmail,Delhi,2023-01-10,45000.0
+1218, Ravi ,21.0,Male,78.0,ECE,invalid,Delhi,2023-01-10,45000.0
+1219,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1220,Vikas,20.0,PREFER NOT TO DISCLOSE,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1221,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,-45000
+1222,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1223,Manish,22.0,Male,65.0,CSE,invalid,Delhi,2023-04-10,45000.0
+1224,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1225,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1226, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1227,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1228,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1229,Rohini,21.0,Female,69.7816411682893,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1230,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1231,Rohini,0.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1232,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1233,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1234,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1235,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1236,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1237,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1238,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1239,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1240,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1241,   Ravi   ,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1242,Kavita,22.0,Female,88.0,CSE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1243,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1244,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1245,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1246,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1247,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1248,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1249,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1250,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1251,Abhishek,21.0,Male,83.0,MECHANICAL,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1252,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1252,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1254,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1255,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1256,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1257,Rohini,21.0,Female,69.7816411682893,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1258,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1259,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1260,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1261,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1262,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1263,Unknown,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1264,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1265,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1266,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1267,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-01-10,45000.0
+1268,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1269,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1270,Vikas,20.0,Male,69.7816411682893,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1271,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1272,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1273,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1274,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1275,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1276,Akash,23.0,Male,69.7816411682893,CSE,akash@gmail.com,Pune,2023-02-22,45000.0
+1277,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1278,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1279,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-01-10,45000.0
+1280, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1281,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1282,Kavita,22.0,Female,88.0,CSE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1283,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1284,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1285,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1286,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1287,Simran,19.0,PREFER NOT TO DISCLOSE,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1288,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1289,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1290,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1291,123,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-01-10,45000.0
+1292,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1293,Unknown,150.0,Female,69.7816411682893,E.C.E,invalid,Mumbai,2023-01-10,45000.0
+1294,Raj,22.0,Male,90.0,CSE,invalid,Delhi,2023-03-10,45000.0
+1295,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1296,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1297,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1298,123,21.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1298,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1300,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,forty thousand
+1301,Abhishek,21.0,Male,69.7816411682893,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1302,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1303,Amit,23.0,Male,69.7816411682893,CSE,invalid,Mumbai,2023-04-28,45000.0
+1304,Raj,22.0,PREFER NOT TO DISCLOSE,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1305,Komal,19.0,Female,69.7816411682893,ME,komal@gmail.com,Pune,2023-01-10,45000.0
+1306,Kavita,22.0,Female,88.0,MECHANICAL,kavita@gmail.com,Pune,2023-05-18,45000.0
+1307,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1308,Komal,19.0,Female,55.0,ME,invalid,Pune,2023-04-15,45000.0
+1309,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1310,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1311,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1312,123,19.0,Female,69.0,ME,divya@gmail.com,Delhi,2023-05-12,45000.0
+1313,Suresh,21.0,Male,69.7816411682893,ME,invalid,Mumbai,2023-03-05,45000.0
+1314, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1315,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1316,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1317,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1318,Abhishek,150.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1319,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1320,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1321,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1322,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1323,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1324,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-01-10,45000.0
+1325,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1326,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1327,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1328,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1329,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1330,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1331,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-01-10,45000.0
+1332,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1333,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1334,Unknown,21.0,Female,82.0,MECHANICAL,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1335,Divya,19.0,Female,69.0,ME,divya@gmail.com,Delhi,2023-05-12,45000.0
+1336,Sanjay,23.0,Male,88.0,CSE,invalid,Mumbai,2023-04-02,-45000
+1337,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1338,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1339,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1340,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1341,Swati,20.0,Female,59.0,CSE,invalid,Pune,2023-03-25,45000.0
+1342,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1343,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1344,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-01-10,45000.0
+1345,123,23.0,PREFER NOT TO DISCLOSE,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1346,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1347,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1348,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1349,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1350,   Ravi   ,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1351,123,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1352,Meena,20.0,Female,69.7816411682893,ECE,invalid,Pune,2023-03-08,45000.0
+1353,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1354,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1355,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1356,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1357,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1358,Ajay,21.0,Male,69.7816411682893,ECE,invalid,Delhi,2023-03-28,45000.0
+1359,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1360,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1361,Divya,19.0,PREFER NOT TO DISCLOSE,69.7816411682893,ME,divya@gmail.com,Delhi,2023-05-12,45000.0
+1362,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1363,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1364,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1365,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-01-10,45000.0
+1366,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1367,Pallavi,19.0,Female,69.7816411682893,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1368,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1369,Divya,19.0,Female,69.0,ME,divya@gmail.com,Delhi,2023-05-12,45000.0
+1370,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1371,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1372,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1373,   Ravi   ,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1374,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1374,Vikas,0.0,Male,40.0,ECE,invalid,Bangalore,2023-03-15,45000.0
+1376,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1377,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1378,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1379,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1380,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1381,Neelam,0.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-01-10,45000.0
+1382,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1383,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1384,Divya,19.0,Female,69.0,ME,invalid,Delhi,2023-05-12,45000.0
+1384,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1386,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1387,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1388,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1389,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1390,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1391, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1392,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1393,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1394, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1394,Naresh,22.0,Male,69.7816411682893,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1396,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1397,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-01-10,45000.0
+1398,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1399,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,-45000
+1400,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1401,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1402,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1403,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1404,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1405,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1406,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1407,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1408,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1409,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1410,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1411,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1412,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1413,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1414,Raj,22.0,Male,90.0,CSE,invalid,Delhi,2023-03-10,45000.0
+1415,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1416,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1417,Divya,19.0,Female,69.0,ME,divya@gmail.com,Delhi,2023-01-10,45000.0
+1418,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1419,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1420,123,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1421,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1422,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1423,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1424,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1425, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1426,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1427,Vikas,20.0,Male,40.0,ECE,invalid,Bangalore,2023-03-15,-45000
+1428,Tina,21.0,Female,82.0,ME,invalid,Mumbai,2023-03-12,45000.0
+1429,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1430,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1431,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1432,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1433,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1434,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1435,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1436,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1437,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1438,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1439,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1440,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1441,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1442,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1443,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1444,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1444,Unknown,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1446,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1447,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1448,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1449,Harsh,21.0,Male,69.7816411682893,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1450,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-01-10,45000.0
+1451,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1452,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1453,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1454,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1455,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-01-10,45000.0
+1456,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1457,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1458,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1459,Unknown,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1460,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1461,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1462,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1463,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1464,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1465,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1466,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1467,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1468,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1469,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1470,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,forty thousand
+1471,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1472,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1472,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-01-10,45000.0
+1474,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1475,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1476,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1477,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1478,Shalini,150.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1479,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1480,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1481,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1482,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1483,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1484,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1485,Akash,23.0,Male,69.7816411682893,CSE,akash@gmail.com,Pune,2023-02-22,45000.0
+1486,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1487,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1488,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1489,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-01-10,45000.0
+1490,Ajay,21.0,Male,69.7816411682893,MECHANICAL,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1491,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1492,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1493,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1494,Unknown,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-01-10,45000.0
+1495,Divya,19.0,Female,69.0,ME,invalid,Delhi,2023-05-12,45000.0
+1495,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1497,Pooja,21.0,Female,69.7816411682893,ME,pooja@gmail.com,Pune,2023-01-10,45000.0
+1498,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,forty thousand
+1499,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1500,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1501,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1502,Raj,21.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1503,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1504,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1505,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1506,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1507,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1508,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1509,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1510,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1511,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1512,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1513,Neelam,20.0,Female,69.7816411682893,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1514,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1515,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1516,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1517,Anuj,20.0,Male,85.0,CSE,invalid,Delhi,2023-01-10,45000.0
+1518,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1519,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1520,Priya,21.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1521,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1522,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1523,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1524, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1525,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1526,Ajay,150.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1527,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1528,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1529,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1530,Kiran,21.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1531,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1532,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1533,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1534,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1535,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1536,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1537,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1538,Pooja,21.0,Female,39.0,ME,invalid,Pune,2023-02-05,45000.0
+1539,123,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1539,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1541,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1542,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1543,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1544,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1545,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1546,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1547,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1548,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1548,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1550,Divya,19.0,Female,69.0,ME,divya@gmail.com,Delhi,2023-05-12,45000.0
+1551, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1552,Unknown,0.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1553,Komal,0.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1554,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1555,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1556,Naresh,22.0,Male,69.7816411682893,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1557,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1558,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1559,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1560,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1561,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1562,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1563,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1564,Unknown,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1565,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1566,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1567,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1568,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1569,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1570,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1571,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1572,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1573,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1574,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1575,Reena,20.0,PREFER NOT TO DISCLOSE,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1576,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1577,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1578,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1579,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1580,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1581,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1582,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1583,Unknown,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1584,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1585,Shalini,21.0,PREFER NOT TO DISCLOSE,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1586,Unknown,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1587,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1588,Vikas,20.0,Male,40.0,ECE,invalid,Bangalore,2023-03-15,45000.0
+1589,   Ravi   ,21.0,PREFER NOT TO DISCLOSE,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1590,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1591,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1592,Sameer,23.0,Male,69.7816411682893,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1593,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1593,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-01-10,45000.0
+1595,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1596,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1597,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1598,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1599,Nikita,21.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1600,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1601,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-01-10,45000.0
+1602,Kavita,22.0,PREFER NOT TO DISCLOSE,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1603,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1604,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1605,Ramesh,22.0,Male,69.7816411682893,ECE,ramesh@gmail.com,Mumbai,2023-01-10,45000.0
+1606,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1607,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1608,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1609,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1610,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-01-10,45000.0
+1611,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1612,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1613,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1614,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1615,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1616,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1617,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1618,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1619,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1620,Akash,23.0,Male,69.7816411682893,MECHANICAL,akash@gmail.com,Pune,2023-02-22,45000.0
+1621,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1622,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-01-10,45000.0
+1623,Pooja,150.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1624,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1625,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1625,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1627,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1628,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1629,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-01-10,45000.0
+1630,Naveen,20.0,Male,69.7816411682893,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1631,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1632,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1633,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1634,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1635,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1636,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1637,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1638,Pallavi,19.0,Female,47.0,ME,invalid,Delhi,2023-03-30,45000.0
+1639,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1640,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1641,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-01-10,45000.0
+1642,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1643,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1644,Unknown,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-01-10,45000.0
+1645,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1646,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1647,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1648,   Ravi   ,22.0,Male,100.0,CSE,invalid,Pune,2023-04-22,45000.0
+1649,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1650,Divya,19.0,Female,69.0,ME,divya@gmail.com,Delhi,2023-05-12,45000.0
+1651,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1652,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1653,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1654,Simran,19.0,PREFER NOT TO DISCLOSE,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1655,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1656,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1657, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1658,Unknown,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1659,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1660,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1661,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1662,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1663,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1664,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1665,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1666,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1667,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1668,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1669,   Ravi   ,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1670,   Ravi   ,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1671,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1672,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1673,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1674,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1674,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1676,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1677,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1678,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1679,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1680,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1681,Naresh,22.0,PREFER NOT TO DISCLOSE,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1682,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1683,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1683,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1685,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1686,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1687,Unknown,20.0,PREFER NOT TO DISCLOSE,69.7816411682893,CSE,invalid,Bangalore,2023-01-10,45000.0
+1688,Ajay,21.0,PREFER NOT TO DISCLOSE,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1689,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1690,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1691,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,CSE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1691,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1693,Shalini,21.0,Female,69.7816411682893,CSE,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1694,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1695,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1696,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1697,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1698,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1699,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1700,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1701,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1702,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1703,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1704,Naveen,20.0,PREFER NOT TO DISCLOSE,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1705,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1706,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1707,Harsh,21.0,Male,69.7816411682893,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1708,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1709,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1710,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1711,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1712,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1713,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1714,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1715,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1716,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1717,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1718,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1719,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1720,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1721,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1722,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1723,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1724,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1725,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1726,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1727,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1728,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1729,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1730,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1731,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1732,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1733,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1734,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1735,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1736,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-01-10,45000.0
+1737,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1738,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1739,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1740,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1741,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1742,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1743,Unknown,0.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1744,Ajay,21.0,Male,69.7816411682893,ECE,invalid,Delhi,2023-03-28,45000.0
+1745,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1746,Reena,20.0,Female,91.0,ECE,invalid,Mumbai,2023-04-20,45000.0
+1747,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1748,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1749,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1749,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1751,Unknown,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1752,Manish,0.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1753,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1754,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1755,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1756,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1757,Pallavi,19.0,PREFER NOT TO DISCLOSE,47.0,CSE,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1758,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1759,Divya,19.0,Female,69.0,ME,divya@gmail.com,Delhi,2023-05-12,45000.0
+1760,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1761,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1762,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1763,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1764,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1765,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1766, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1767,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1768,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1769,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1770,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1771,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1772,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1773,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1774,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1775,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1776,Harsh,21.0,Male,69.7816411682893,CSE,invalid,Mumbai,2023-05-15,45000.0
+1777,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-01-10,45000.0
+1778,Anuj,20.0,Male,69.7816411682893,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1779,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1780,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1781,Deepa,21.0,PREFER NOT TO DISCLOSE,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1782,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1783,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,forty thousand
+1784,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1785,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1786,Manish,22.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1787,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1788,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1789,Komal,19.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1790,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1791,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1792,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1793,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,forty thousand
+1794,Ajay,150.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-01-10,45000.0
+1795,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1796,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1797,Neelam,20.0,Female,76.0,CSE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1798,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1799,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1800,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1801,Vikas,20.0,PREFER NOT TO DISCLOSE,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1802,Reena,20.0,Female,91.0,ECE,invalid,Mumbai,2023-04-20,45000.0
+1803,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1804,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1805,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1806,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1807,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1808,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1809,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1810,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1811,Divya,19.0,Female,69.0,CSE,divya@gmail.com,Delhi,2023-05-12,45000.0
+1812,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1813,Naveen,20.0,Male,54.0,ECE,invalid,Pune,2023-05-10,45000.0
+1814,Ramesh,22.0,PREFER NOT TO DISCLOSE,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,-45000
+1815,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,forty thousand
+1816,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1817,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1818,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1819,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1820,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1821,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1822,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-01-10,45000.0
+1823,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1824,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1825,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1826,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1827,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1828,Unknown,21.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1829,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1830,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1831,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1832,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1833,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1834,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1835,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1836,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1837,Harsh,21.0,Male,73.0,MECHANICAL,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1838,Vikas,150.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1839,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1840,Reena,20.0,Female,91.0,ECE,invalid,Mumbai,2023-04-20,45000.0
+1841,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1841,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-01-10,45000.0
+1843, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1844,Anuj,20.0,Male,69.7816411682893,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1845,Shalini,21.0,Female,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1846,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1847,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1848,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1849,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1850,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1851,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-01-10,45000.0
+1852,Sanjay,23.0,Male,88.0,CSE,invalid,Mumbai,2023-04-02,45000.0
+1853,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1854,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1855,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1856,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1857,Manish,0.0,Male,65.0,CSE,manish@gmail,Delhi,2023-04-10,45000.0
+1858,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1859,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1860,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1861,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1862,Nikita,19.0,Female,69.7816411682893,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1863,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1864,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1865,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1866,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1867,Nikita,0.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-01-10,45000.0
+1868,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1868,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1870,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1871,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1872,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1873,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1874,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1875, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,45000.0
+1876,Ramesh,22.0,Male,34.0,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1877,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1878,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1879,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1880,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1881,Harsh,21.0,Male,73.0,CSE,invalid,Mumbai,2023-05-15,45000.0
+1882,Vikas,20.0,Male,40.0,E.C.E,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1883,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1884,Neelam,20.0,Female,76.0,ECE,neelam@gmail.com,Delhi,2023-04-05,45000.0
+1885,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1886,Akash,23.0,Male,69.7816411682893,ME,akash@gmail.com,Pune,2023-02-22,45000.0
+1887,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1888,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1889,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1890,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,45000.0
+1891,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1892,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1893,Unknown,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1894,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1895,Swati,20.0,Female,59.0,CSE,swati@gmail.com,Pune,2023-03-25,45000.0
+1896,Pallavi,19.0,Female,47.0,ME,pallavi@gmail.com,Delhi,2023-03-30,45000.0
+1897,Rohini,21.0,Female,92.0,ME,rohini@gmail.com,Pune,2023-04-08,45000.0
+1898,Unknown,20.0,PREFER NOT TO DISCLOSE,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1899,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1900,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1901,Aman,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1902,Suresh,21.0,Male,48.0,E.C.E,invalid,Mumbai,2023-03-05,45000.0
+1903,Ajay,21.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-03-28,45000.0
+1904,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1905,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1906,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1907,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1908,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1909,123,21.0,Male,69.7816411682893,CSE,invalid,Pune,2023-01-10,45000.0
+1910,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1911,Pooja,21.0,Female,39.0,ME,pooja@gmail.com,Pune,2023-02-05,45000.0
+1912,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1913,Divya,19.0,Female,69.0,ME,divya@gmail.com,Delhi,2023-05-12,45000.0
+1914,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1915,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-01-10,45000.0
+1916,Sunita,20.0,Female,35.0,CSE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1917,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-01-10,45000.0
+1918,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1919,Swati,20.0,Female,69.7816411682893,CSE,invalid,Pune,2023-03-25,45000.0
+1920,Simran,19.0,Female,69.7816411682893,ME,simran@gmail.com,Chennai,2023-03-01,45000.0
+1921,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1922,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1923,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1924,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-01-10,45000.0
+1925,Sanjay,23.0,Male,88.0,CSE,sanjay@gmail.com,Mumbai,2023-04-02,45000.0
+1926,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1927,Kavita,22.0,Female,88.0,ECE,kavita@gmail.com,Pune,2023-05-18,45000.0
+1928,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1929,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1930,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1931,Anuj,20.0,Male,85.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1932,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,rohit@gmail.com,Mumbai,2023-02-15,45000.0
+1933,Sameer,23.0,Male,69.7816411682893,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1934,Komal,21.0,Female,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1935,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1936,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1937,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1937,Unknown,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1939,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1940,Ajay,0.0,Male,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-01-10,45000.0
+1941,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1942,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-01-10,45000.0
+1943,Kiran,19.0,Male,69.7816411682893,CSE,kiran@gmail.com,Pune,2023-03-18,45000.0
+1944, Ravi ,21.0,Male,78.0,ECE,ravi@gmail,Delhi,2023-01-10,forty thousand
+1945,123,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1946,Naresh,22.0,Male,72.0,ME,invalid,Mumbai,2023-03-22,45000.0
+1947,Sunita,20.0,Female,35.0,ECE,sunita@gmail.com,Delhi,2023-02-18,45000.0
+1948,123,21.0,Male,45.0,CSE,invalid,Bangalore,2023-01-10,45000.0
+1949,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1950,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1951,Vikas,20.0,Male,40.0,ECE,vikas@gmail.com,Bangalore,2023-03-15,45000.0
+1952,   Ravi   ,19.0,Female,69.7816411682893,ME,divya@gmail.com,Delhi,2023-05-12,45000.0
+1953,Yogesh,21.0,Male,66.0,ME,yogesh@gmail.com,Delhi,2023-05-05,45000.0
+1954,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1955,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1956,Suresh,21.0,Male,48.0,ME,invalid,Mumbai,2023-03-05,45000.0
+1957,Prakash,22.0,Male,100.0,CSE,prakash@gmail.com,Pune,2023-04-22,45000.0
+1958,Komal,19.0,PREFER NOT TO DISCLOSE,55.0,ME,komal@gmail.com,Pune,2023-04-15,45000.0
+1959,Unknown,21.0,Male,67.0,CSE,invalid,Delhi,2023-01-25,45000.0
+1960,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-03-20,45000.0
+1961,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
+1962,Ajay,21.0,PREFER NOT TO DISCLOSE,69.7816411682893,ECE,ajay@gmail.com,Delhi,2023-01-10,45000.0
+1963,Kunal,22.0,Male,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1964,123,21.0,PREFER NOT TO DISCLOSE,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1965,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-02-28,45000.0
+1966,Shalini,21.0,PREFER NOT TO DISCLOSE,69.7816411682893,ME,shalini@gmail.com,Delhi,2023-04-25,45000.0
+1967,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1968,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-01-10,45000.0
+1969,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1970,Deepa,21.0,Female,69.7816411682893,ECE,invalid,Delhi,2023-03-20,45000.0
+1971,Nikita,19.0,Female,55.0,CSE,nikita@gmail,Chennai,2023-01-10,45000.0
+1972,Ramesh,22.0,Male,69.7816411682893,ECE,ramesh@gmail.com,Mumbai,2023-02-12,45000.0
+1973,Raj,22.0,Male,90.0,CSE,raj@gmail.com,Delhi,2023-03-10,45000.0
+1973,Deepa,21.0,Female,68.0,ECE,deepa@gmail.com,Delhi,2023-01-10,45000.0
+1975,Priya,19.0,Female,69.7816411682893,CSE,priya@gmail.com,Delhi,2023-01-10,-45000
+1976,Kunal,22.0,PREFER NOT TO DISCLOSE,72.0,CSE,kunal@gmail.com,Delhi,2023-01-20,45000.0
+1977,Unknown,22.0,Female,69.7816411682893,ME,invalid,Mumbai,2023-01-10,45000.0
+1978,Amit,23.0,Male,69.7816411682893,CSE,invalid,Mumbai,2023-04-28,45000.0
+1979,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1980,Suresh,21.0,Male,69.7816411682893,ME,invalid,Mumbai,2023-03-05,45000.0
+1981,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1982,Abhishek,21.0,Male,83.0,CSE,abhishek@gmail.com,Delhi,2023-04-18,45000.0
+1983,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-05-15,45000.0
+1984,Tina,21.0,Female,82.0,ME,tina@gmail.com,Mumbai,2023-03-12,45000.0
+1985,Varun,150.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1986,Harsh,21.0,Male,73.0,CSE,harsh@gmail.com,Mumbai,2023-01-10,45000.0
+1987,Rohit,20.0,PREFER NOT TO DISCLOSE,60.0,ECE,invalid,Mumbai,2023-02-15,45000.0
+1988,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1989,Sameer,23.0,Male,91.0,ME,sameer@gmail.com,Delhi,2023-05-20,45000.0
+1990,Farah,22.0,Female,81.0,CSE,farah@gmail.com,Mumbai,2023-05-08,45000.0
+1991,Meena,20.0,Female,69.7816411682893,ECE,meena@gmail.com,Pune,2023-03-08,45000.0
+1992,Sneha,20.0,Female,78.0,ECE,sneha@gmail.com,Pune,2023-05-01,45000.0
+1993,Amit,23.0,Male,69.7816411682893,CSE,amit@gmail.com,Mumbai,2023-04-28,45000.0
+1994,Reena,20.0,Female,91.0,CSE,reena@gmail.com,Mumbai,2023-04-20,forty thousand
+1995,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+1996,Naresh,22.0,Male,72.0,ME,naresh@gmail.com,Mumbai,2023-03-22,45000.0
+1997,Varun,20.0,Male,69.7816411682893,ECE,varun@gmail.com,Mumbai,2023-04-12,45000.0
+1997,Naveen,20.0,Male,54.0,ECE,naveen@gmail.com,Pune,2023-05-10,45000.0
+1999,Neha,20.0,Female,88.0,CSE,anuj@gmail.com,Delhi,2023-01-10,45000.0
+2000,Reena,20.0,Female,91.0,ECE,reena@gmail.com,Mumbai,2023-04-20,45000.0
