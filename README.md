@@ -46,10 +46,11 @@ Student-Performance-Analytics/
 │   └── student_data_cleaning_eda.ipynb
 │
 ├── screenshots/
-│
+├── certificate.png/
 ├── README.md
 ├── LICENSE
 └── requirements.txt
+
 ```
 
 ---
@@ -101,6 +102,10 @@ Project screenshots will be added after dashboard completion.
 - Improve visual storytelling with advanced charts.
 
 ---
+
+## 📜 Training Certificate
+
+![Data Cleaning Certificate](data_cleaning_using_python_certificate.png)
 
 ## 👨‍💻 Author
 
